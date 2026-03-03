@@ -1,0 +1,22 @@
+# requirements.txt — Backend Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ─── Core data science ────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.1.0
+
+# ─── HTTP + environment ───────────────────────────────────────
+requests>=2.32.0
+python-dotenv>=1.0.0
+
+# ─── FastAPI web framework ────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# ─── Pydantic email validation (required for EmailStr in Pydantic v2) ─
+email-validator>=2.1.0
+
+# ─── Auth ─────────────────────────────────────────────────────
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.1
